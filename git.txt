@@ -1,0 +1,37 @@
+Here are the git commands you'll use most, run from the repo folder (/Users/minion/neetcode-submissions).
+
+Everyday flow:
+
+git status                      # see what's changed
+git add .                       # stage all changes (or: git add <file>)
+git commit -m "your message"    # save a snapshot
+git push                        # upload to GitHub
+git pull                        # download the latest from GitHub
+
+
+
+Looking around:
+
+git log --oneline               # list past commits, one line each
+git diff                        # show changes you haven't staged yet
+git diff --staged               # show changes you've staged
+
+
+Branches:
+
+git branch                      # list branches
+git switch -c new-branch        # create a branch and move to it
+git switch main                 # go back to main
+git merge new-branch            # merge a branch into the one you're on
+
+
+Undoing things:
+
+git restore <file>              # throw away unsaved edits to a file
+git restore --staged <file>     # unstage a file but keep its edits
+git commit --amend              # fix the last commit's message or contents
+
+
+Starting out:
+git clone <url>                 # copy a repo from GitHub
+git init                        # turn the current folder into a repo
