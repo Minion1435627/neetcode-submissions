@@ -1,3 +1,4 @@
+# My version
 class Solution:
     def isAnagram(self, s: str, t: str) -> bool:
         chars = {}
@@ -15,6 +16,19 @@ class Solution:
             return True
         else:
             return False
+
+s = "racecar"
+t = "carrace"
+is_anagram = Solution().isAnagram(s, t)
+print(is_anagram)  # Output: True
+s = "jar"
+t = "jam"
+is_anagram = Solution().isAnagram(s, t)
+print(is_anagram)  # Output: False
+s = "x"
+t = "x"
+is_anagram = Solution().isAnagram(s, t)
+print(is_anagram)  # Output: True
             
 
 
