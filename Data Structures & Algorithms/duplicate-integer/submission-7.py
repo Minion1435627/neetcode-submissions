@@ -5,3 +5,11 @@ class Solution:
             if nums[i] == nums [(i - 1)]:
                 return True
         return False
+
+"""
+.sort()
+
+Time & Space complexity: 
+Time  complexity: O (nlogn)
+Space Complexity: O (n) or O (1)
+"""

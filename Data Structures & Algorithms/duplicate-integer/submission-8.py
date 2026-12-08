@@ -7,3 +7,11 @@ class Solution:
             else:
                 seen.add(num)
         return False
+
+"""
+.add(x)
+
+Time & Space complexity: 
+Time  complexity: O (n)
+Space Complexity: O (n) 
+"""
