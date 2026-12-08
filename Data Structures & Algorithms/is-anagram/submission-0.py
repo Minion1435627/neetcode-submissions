@@ -15,4 +15,9 @@ class Solution:
                 continue
 
         return True
-        
+
+"""
+Time & Space complexity: 
+Time  complexity: O (n log n + m long m)
+Space Complexity: O (1) or O (n + m)
+"""
